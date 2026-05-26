@@ -1,0 +1,5 @@
+.shopify
+.idea
+node_modules
+
+shopify.theme.toml
